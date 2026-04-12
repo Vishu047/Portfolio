@@ -1,0 +1,129 @@
+/* ============================================
+   Projects Page
+   ============================================ */
+
+/* --- Filter --- */
+.projects-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--card-radius);
+}
+
+.projects-filter__icon {
+  color: var(--text-muted);
+  margin-right: 8px;
+}
+
+.projects-filter__btn {
+  padding: 8px 18px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: var(--font-body);
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.projects-filter__btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.projects-filter__btn--active {
+  background: var(--accent-gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* --- Projects Grid --- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 24px;
+}
+
+/* --- Project Card (pcard) --- */
+.pcard__banner {
+  height: 180px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 20px;
+  position: relative;
+  border-radius: var(--card-radius) var(--card-radius) 0 0;
+}
+
+.pcard__number {
+  font-family: var(--font-heading);
+  font-size: 5rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.15);
+  line-height: 1;
+}
+
+.pcard__featured {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 5px 14px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+}
+
+.pcard__body {
+  padding: 28px;
+}
+
+.pcard__body h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.pcard__body p {
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+}
+
+.pcard__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.pcard__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.pcard__btn {
+  padding: 10px 20px;
+  font-size: 0.82rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pcard__banner {
+    height: 140px;
+  }
+}

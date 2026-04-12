@@ -1,0 +1,53 @@
+/* ============================================
+   404 Not Found
+   ============================================ */
+.not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.not-found__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(108, 99, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.not-found__content {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.not-found__code {
+  font-size: clamp(6rem, 15vw, 12rem);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.not-found__content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.not-found__content p {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+.not-found__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
